@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude — AI That Understands You</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">Claude</div>
+    <ul class="nav__links">
+      <li><a href="#capabilities">Capabilities</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#usecases">Use Cases</a></li>
+      <li><a href="#cta" class="nav__cta">Try Claude</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero parallax-section" id="hero">
+    <div class="parallax-bg" data-speed="0.4" id="hero-bg"></div>
+    <div class="hero__particles" id="particles"></div>
+    <div class="hero__content reveal">
+      <span class="hero__badge">Powered by Anthropic</span>
+      <h1 class="hero__title">
+        Meet <span class="gradient-text">Claude</span>
+      </h1>
+      <p class="hero__sub">
+        An AI assistant built for thoughtful conversation,<br />
+        deep reasoning, and genuine helpfulness.
+      </p>
+      <div class="hero__actions">
+        <a href="#capabilities" class="btn btn--primary">Explore Capabilities</a>
+        <a href="#usecases" class="btn btn--ghost">See Use Cases</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- CAPABILITIES -->
+  <section class="section capabilities" id="capabilities">
+    <div class="parallax-bg parallax-bg--light" data-speed="0.2" id="cap-bg"></div>
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">What Claude Can Do</p>
+        <h2 class="section__title">Endless <span class="gradient-text">Possibilities</span></h2>
+        <p class="section__desc">From writing a poem to debugging complex code — Claude handles it all with nuance and care.</p>
+      </div>
+      <div class="cards">
+
+        <div class="card reveal" data-delay="0">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="4" y="8" width="40" height="32" rx="4" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M14 20l-6 4 6 4M34 20l6 4-6 4M22 30l4-12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Code & Debug</h3>
+          <p class="card__desc">Write, review, and fix code across dozens of languages. Claude understands context and explains its reasoning.</p>
+          <ul class="card__list">
+            <li>Generate full applications</li>
+            <li>Spot and fix bugs instantly</li>
+            <li>Explain complex logic clearly</li>
+          </ul>
+        </div>
+
+        <div class="card card--accent reveal" data-delay="100">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 12h32M8 18h24M8 24h28M8 30h20M8 36h24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="38" cy="34" r="7" fill="none" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M35 34l2 2 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Write & Edit</h3>
+          <p class="card__desc">Craft essays, stories, emails, and reports with precise tone, style, and structure every time.</p>
+          <ul class="card__list">
+            <li>Adapt to any writing style</li>
+            <li>Edit for clarity and impact</li>
+            <li>Summarize long documents</li>
+          </ul>
+        </div>
+
+        <div class="card reveal" data-delay="200">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="24" cy="24" r="16" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M24 14v10l6 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 24H4M44 24h-4M24 4V8M24 44v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Analyze & Research</h3>
+          <p class="card__desc">Dive deep into data, documents, and complex topics. Get structured insights fast.</p>
+          <ul class="card__list">
+            <li>Process long documents</li>
+            <li>Extract key information</li>
+            <li>Compare and contrast ideas</li>
+          </ul>
+        </div>
+
+        <div class="card reveal" data-delay="0">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 8C15.163 8 8 15.163 8 24s7.163 16 16 16 16-7.163 16-16S32.837 8 24 8z" stroke="currentColor" stroke-width="2.5"/>
+              <path d="M18 20c0-3.314 2.686-4 6-4s6 .686 6 4c0 4-6 6-6 9" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="24" cy="35" r="1.5" fill="currentColor"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Reason & Solve</h3>
+          <p class="card__desc">Tackle math problems, logical puzzles, and strategic decisions with step-by-step clarity.</p>
+          <ul class="card__list">
+            <li>Multi-step math & logic</li>
+            <li>Strategic planning</li>
+            <li>Pros & cons analysis</li>
+          </ul>
+        </div>
+
+        <div class="card card--accent reveal" data-delay="100">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M8 36l8-8 6 6 8-12 10 14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="4" y="8" width="40" height="32" rx="3" stroke="currentColor" stroke-width="2.5"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Data & Insights</h3>
+          <p class="card__desc">Turn raw numbers into meaningful narratives. Understand trends and make data-driven decisions.</p>
+          <ul class="card__list">
+            <li>Interpret charts & tables</li>
+            <li>Spot patterns in data</li>
+            <li>Build reports & dashboards</li>
+          </ul>
+        </div>
+
+        <div class="card reveal" data-delay="200">
+          <div class="card__icon">
+            <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 6C14 6 8 14 8 22c0 5 3 9 6 11v5l10-3 10 3v-5c3-2 6-6 6-11 0-8-6-16-16-16z" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M18 22h12M21 27h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Converse & Create</h3>
+          <p class="card__desc">Brainstorm ideas, roleplay scenarios, get feedback, and collaborate on any creative project.</p>
+          <ul class="card__list">
+            <li>Brainstorming sessions</li>
+            <li>Creative storytelling</li>
+            <li>Feedback & iteration</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="section how" id="how">
+    <div class="parallax-bg parallax-bg--dark" data-speed="0.3" id="how-bg"></div>
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">Under the Hood</p>
+        <h2 class="section__title">How <span class="gradient-text">Claude</span> Works</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal" data-delay="0">
+          <div class="step__num">01</div>
+          <div class="step__body">
+            <h3>You Ask</h3>
+            <p>Type anything — a question, a task, a problem. Claude reads every word with full context.</p>
+          </div>
+        </div>
+        <div class="step__connector reveal" data-delay="50"></div>
+        <div class="step reveal" data-delay="100">
+          <div class="step__num">02</div>
+          <div class="step__body">
+            <h3>Claude Thinks</h3>
+            <p>Constitutional AI and extensive training allow Claude to reason carefully before responding.</p>
+          </div>
+        </div>
+        <div class="step__connector reveal" data-delay="150"></div>
+        <div class="step reveal" data-delay="200">
+          <div class="step__num">03</div>
+          <div class="step__body">
+            <h3>You Receive</h3>
+            <p>A thoughtful, accurate, and helpful response — with follow-up questions when clarity is needed.</p>
+          </div>
+        </div>
+        <div class="step__connector reveal" data-delay="250"></div>
+        <div class="step reveal" data-delay="300">
+          <div class="step__num">04</div>
+          <div class="step__body">
+            <h3>Iterate Together</h3>
+            <p>Refine, expand, change direction. Claude remembers the full conversation context.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS BAND -->
+  <section class="stats-band">
+    <div class="stat reveal" data-delay="0">
+      <span class="stat__num counter" data-target="200">0</span><span class="stat__unit">K+</span>
+      <span class="stat__label">Tokens in Context</span>
+    </div>
+    <div class="stat__divider"></div>
+    <div class="stat reveal" data-delay="100">
+      <span class="stat__num counter" data-target="30">0</span><span class="stat__unit">+</span>
+      <span class="stat__label">Languages Supported</span>
+    </div>
+    <div class="stat__divider"></div>
+    <div class="stat reveal" data-delay="200">
+      <span class="stat__num counter" data-target="99">0</span><span class="stat__unit">%</span>
+      <span class="stat__label">Helpfulness Rate</span>
+    </div>
+    <div class="stat__divider"></div>
+    <div class="stat reveal" data-delay="300">
+      <span class="stat__num counter" data-target="24">0</span><span class="stat__unit">/7</span>
+      <span class="stat__label">Always Available</span>
+    </div>
+  </section>
+
+  <!-- USE CASES -->
+  <section class="section usecases" id="usecases">
+    <div class="container">
+      <div class="section__header reveal">
+        <p class="section__label">Real-World Applications</p>
+        <h2 class="section__title">Built for <span class="gradient-text">Everyone</span></h2>
+      </div>
+      <div class="usecase-grid">
+
+        <div class="usecase reveal" data-delay="0">
+          <div class="usecase__img usecase__img--dev">
+            <div class="code-mock">
+              <div class="code-mock__bar"><span></span><span></span><span></span></div>
+              <pre><code><span class="c-kw">async function</span> <span class="c-fn">fetchData</span>(<span class="c-param">url</span>) {
+  <span class="c-kw">const</span> res = <span class="c-kw">await</span> fetch(url);
+  <span class="c-kw">return</span> res.<span class="c-fn">json</span>();
+}</code></pre>
+            </div>
+          </div>
+          <div class="usecase__body">
+            <h3>Developers</h3>
+            <p>Autocomplete, explain, refactor, and test code at the speed of thought. Your AI pair programmer.</p>
+          </div>
+        </div>
+
+        <div class="usecase usecase--reverse reveal" data-delay="100">
+          <div class="usecase__img usecase__img--writer">
+            <div class="doc-mock">
+              <div class="doc-mock__line doc-mock__line--title"></div>
+              <div class="doc-mock__line"></div>
+              <div class="doc-mock__line doc-mock__line--short"></div>
+              <div class="doc-mock__line"></div>
+              <div class="doc-mock__line doc-mock__line--mid"></div>
+              <div class="doc-mock__line"></div>
+            </div>
+          </div>
+          <div class="usecase__body">
+            <h3>Writers & Creators</h3>
+            <p>Draft, refine, and polish content. Claude adapts to your voice and helps you communicate with impact.</p>
+          </div>
+        </div>
+
+        <div class="usecase reveal" data-delay="0">
+          <div class="usecase__img usecase__img--biz">
+            <div class="chart-mock">
+              <div class="bar" style="height:60%"></div>
+              <div class="bar bar--accent" style="height:85%"></div>
+              <div class="bar" style="height:45%"></div>
+              <div class="bar bar--accent" style="height:95%"></div>
+              <div class="bar" style="height:70%"></div>
+            </div>
+          </div>
+          <div class="usecase__body">
+            <h3>Business & Strategy</h3>
+            <p>Research markets, draft proposals, analyze competitors, and make smarter decisions faster.</p>
+          </div>
+        </div>
+
+        <div class="usecase usecase--reverse reveal" data-delay="100">
+          <div class="usecase__img usecase__img--edu">
+            <div class="edu-mock">
+              <div class="edu-mock__q">Q: What is entropy?</div>
+              <div class="edu-mock__a">A: Entropy is a measure of disorder or randomness in a system...</div>
+            </div>
+          </div>
+          <div class="usecase__body">
+            <h3>Students & Educators</h3>
+            <p>Explain difficult concepts, quiz yourself, or prepare lesson plans. Learning, reimagined.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="cta">
+    <div class="parallax-bg parallax-bg--cta" data-speed="0.35" id="cta-bg"></div>
+    <div class="cta-content reveal">
+      <p class="section__label">Get Started Today</p>
+      <h2 class="cta-content__title">Ready to experience<br /><span class="gradient-text">the future of AI?</span></h2>
+      <p class="cta-content__desc">Join millions of people using Claude to think, create, and achieve more every day.</p>
+      <a href="https://claude.ai" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--large">Start with Claude</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">Claude</span>
+        <p>An AI assistant by <a href="https://anthropic.com" target="_blank" rel="noopener noreferrer">Anthropic</a>.<br />Built to be helpful, harmless, and honest.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Product</h4>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#how">How It Works</a>
+        <a href="#usecases">Use Cases</a>
+      </div>
+      <div class="footer__links">
+        <h4>Company</h4>
+        <a href="https://anthropic.com" target="_blank" rel="noopener noreferrer">Anthropic</a>
+        <a href="https://anthropic.com/research" target="_blank" rel="noopener noreferrer">Research</a>
+        <a href="https://anthropic.com/safety" target="_blank" rel="noopener noreferrer">Safety</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Anthropic. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
